@@ -7,7 +7,7 @@ export default function Home() {
       </div>
       <div className="panel">
         <p>Go to the brand dashboard to create quests and monitor completions.</p>
-        <a href="/dashboard" className="tag">Open Dashboard</a>
+        <a href="/login" className="tag">Brand Login</a>
       </div>
     </main>
   );

@@ -33,3 +33,16 @@ create table if not exists quests (
   status text default 'active',
   created_at timestamptz default now()
 );
+
+create table if not exists brand_profiles (
+  id uuid primary key default gen_random_uuid(),
+  wallet_pubkey text unique,
+  email text unique,
+  brand_name text not null,
+  twitter_url text not null,
+  telegram_handle text not null,
+  escrow_pubkey text,
+  escrow_secret_enc text,
+  login_method text not null,
+  created_at timestamptz default now()
+);
